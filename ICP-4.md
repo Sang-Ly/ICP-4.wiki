@@ -25,3 +25,5 @@ And lastly I added the Twitter account so that I can tweet the weather to Twitte
 
 ### Conclusion
 Conclusion for in class project 4. I was not able to fully complete the project because of the Twitter changes issue. Every time I "Deploy" my Twitter editor gave me an error saying "missing twitter credentials." I looked online for solution, however the solution were to use the "add the credential" button. Which in my case Twitter updated their remote post policy and I was unable to post my weather stat on Twitter. Another solution told me to create a Twitter Developer Application, which is a bad solution for student because the application has to go under review before it was accepted. So who knows when the Twitter Developer is made available for students. All in all, beside the Twitter issue error I was able to complete everything else. I was able to show the weather statistic.  
+
+<a href="http://tinypic.com?ref=hvw1zr" target="_blank"><img src="http://i66.tinypic.com/hvw1zr.png" border="0" alt="Image and video hosting by TinyPic"></a>
