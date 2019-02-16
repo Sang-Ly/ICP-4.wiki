@@ -1,6 +1,9 @@
 Sources Code
 https://github.com/Sang-Ly/ICP-4
 
+video
+https://www.youtube.com/watch?v=oHtwJARLvOg&feature=youtu.be
+
 ### Introduction
 Creating an in class project that allow user to tweet the weather of their location or any location and post it on Twitter using Node Red. 
 
