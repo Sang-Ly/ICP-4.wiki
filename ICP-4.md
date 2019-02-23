@@ -29,5 +29,5 @@ I decided since this is my first time working with Node Red. The best example fo
 And lastly I added the Twitter account so that I can tweet the weather to Twitter via Node Red.
 
 ### Conclusion
-Conclusion for ICP 4 I was able to complete the model and was able to post the weather of Kansas City onto my Twitter account. 
+Conclusion for ICP 4 I was able to complete the model and I was able to post the weather of Kansas City onto my Twitter account. I was able to learn about Node Red and how to use the open weather map on top learning how to create an API key from Twitter.
 
